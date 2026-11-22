@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#263E50" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#263E50" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#498BC1"/>
+      <stop offset="1" stop-color="#1F497C"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#83C9F3"/>
+      <stop offset=".54" stop-color="#589FDC"/>
+      <stop offset="1" stop-color="#306DAE"/>
+    </linearGradient>
+    <linearGradient id="well" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#79BDF0"/>
+      <stop offset="1" stop-color="#548FC7"/>
+    </linearGradient>
+    <linearGradient id="water" x1=".08" y1="0" x2=".86" y2="1">
+      <stop offset="0" stop-color="#205A8C"/>
+      <stop offset="1" stop-color="#183759"/>
+    </linearGradient>
+    <linearGradient id="fish" x1=".08" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFAE79"/>
+      <stop offset="1" stop-color="#F9825F"/>
+    </linearGradient>
+    <clipPath id="fish-body">
+      <path d="M329 527C337 497 376 474 419 465
+               C467 456 510 469 541 490
+               C556 500 568 503 586 505V548
+               C567 550 554 553 538 563
+               C504 585 466 595 425 590
+               C379 585 341 567 330 543
+               C327 537 327 532 329 527Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  <ellipse cx="518" cy="802" rx="344" ry="76" fill="url(#shadow)"/>
+  <g transform="rotate(-7 508 510)">
+    <rect x="234" y="215" width="584" height="580" rx="125" fill="url(#side)"/>
+    <rect x="191" y="201" width="584" height="578" rx="125" fill="url(#rim)"/>
+    <rect x="226" y="234" width="512" height="508" rx="109" fill="url(#well)"/>
+    <path d="M226 410C310 378 393 423 482 416
+             C575 408 646 384 738 410
+             V633a109 109 0 0 1-109 109H335a109 109 0 0 1-109-109Z"
+          fill="url(#water)"/>
+    <path d="M226 410C310 378 393 423 482 416
+             C575 408 646 384 738 410"
+          fill="none" stroke="#BFDEF8" stroke-opacity=".7" stroke-width="6"/>
+    <g fill="#F6835B">
+      <path d="M398 479C413 450 438 441 462 447
+               C478 451 482 462 498 474L479 490Z"/>
+      <path d="M551 510C580 508 599 485 623 484
+               C644 481 639 505 638 524
+               C637 544 645 567 625 568
+               C603 569 582 543 554 544Z"/>
+    </g>
+    <g clip-path="url(#fish-body)">
+      <rect x="326" y="456" width="264" height="141" fill="url(#fish)"/>
+      <path d="M397 458C434 496 434 548 400 593
+               M491 456C525 499 524 551 492 593"
+            fill="none" stroke="#FFF1DA" stroke-width="26"/>
+    </g>
+    <circle cx="376" cy="522" r="12" fill="#293D4C"/>
+    <path d="M403 634h155m-155 44h106" fill="none" stroke="#9FC6EB"
+          stroke-width="23" stroke-linecap="round"/>
+  </g>
+</svg>
