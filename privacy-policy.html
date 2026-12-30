@@ -9,19 +9,83 @@
 body{margin:0;background:#f6f8f3;color:#0c2725;font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 main{max-width:660px;margin:auto;padding:32px 24px}img{width:48px;height:48px;vertical-align:middle;margin-right:12px}
 h1{font-size:2rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}a{color:#096559;overflow-wrap:anywhere}footer{margin-top:2rem;border-top:1px solid #d9e2da;padding-top:1rem}
+
+nav{display:flex;flex-wrap:wrap;gap:4px 10px;margin:20px 0 26px;border-block:1px solid #d9e2da;padding:8px 0}
+nav a{display:inline-flex;align-items:center;padding:0 9px;min-height:44px;font-size:15px;text-decoration:none;border-radius:12px}
+nav [aria-current]{background:#096559;color:white}
+article{overflow-wrap:anywhere}h1{text-wrap:balance}article:lang(ja) h1{font-size:1.65rem}
+@media(max-width:460px){main{padding:24px 16px}nav{gap:2px}nav a{padding:0 6px;font-size:14px}h1{font-size:1.65rem}}
 </style>
-</head>
-<body><main>
-<header><img src="./reef-mark.svg" alt=""><strong>海缸助手</strong></header>
-<h1>海缸助手隐私政策</h1><p>更新日期为 2026 年 12 月 27 日，适用于海缸助手 3.1。开发者联系方式为 hi@wangjiacheng.com。</p>
+</head><body><main>
+<article id="zh-Hans" lang="zh-Hans"><header><img src="./reef-mark.svg" alt=""><strong>海缸助手</strong></header>
+<nav><a lang="zh-Hans" hreflang="zh-Hans" href="?lang=zh-Hans#zh-Hans" aria-current="page">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh-Hant#zh-Hant">繁體中文</a><a lang="en" hreflang="en" href="?lang=en#en">English</a><a lang="ja" hreflang="ja" href="?lang=ja#ja">日本語</a></nav>
+<h1>海缸助手隐私政策</h1><p>更新日期为 2026 年 12 月 28 日，适用于海缸助手 3.1。开发者联系方式为 hi@wangjiacheng.com。</p>
 <h2>本机记录与分析</h2><p>无需注册海缸助手账号。鱼缸资料、照片、测量、维护、滴定、鱼类、珊瑚、耗材和设置保存在设备上。水质分析、用量估算和年度报告使用本机资料生成。应用不通过开发者服务器收集养缸记录，不使用广告、行为追踪或定位。</p>
 <h2>自愿开启 iCloud</h2><p>在「我的 → iCloud 同步」确认后，应用使用 Apple CloudKit 将全部鱼缸的资料、照片、测量、维护、滴定、生物、耗材和目标范围同步至当前 Apple 账户的私人数据库，供同一账户的设备使用。默认关闭，关闭时仍可离线记录。提醒设置、外观和本机恢复副本不参与这项同步。</p>
 <h2>同步标识与后台更新</h2><p>本机保存 CloudKit 返回的账户标识和鱼缸版本，用于防止不同账户混用、识别修改及处理冲突。开启同步后，应用通过 Apple 的静默通知获知云端变化，系统可在后台唤醒应用进行同步。关闭同步后，本设备停止后续同步，不处理后续同步通知。</p>
-<h2>保留、关闭与删除</h2><p>可随时在「我的 → iCloud 同步」关闭本机同步。关闭或卸载不会清空云端，重新开启会处理停用期间的修改和删除。本机资料保留至主动删除或卸载。云端资料保留至同步删除或由用户在系统中清理，期限也受 Apple 服务规则影响。</p>
+<h2>保留、关闭与删除</h2><p>可随时在「我的 → iCloud 同步」关闭本机同步。关闭或卸载不会清空云端，重新开启会处理停用期间的修改和删除。本机资料保留至主动删除或卸载。云端资料保留至同步删除或由用户在系统中清理，期限也受 Apple 服务规则影响。清理前请先在各设备关闭同步。发现已同步鱼缸的云端记录缺失时，应用会暂停上传，确认后才会重新上传。切换到独立账号资料后，原资料仍保留在本机，切回原账号可重新使用。</p>
 <h2>如何删除同步资料</h2><p>先确认相关设备已完成同步，再删除单条记录或到「我的 → 鱼缸管理」删除鱼缸。保持联网，核对同步时间和其他设备。删除会同步到其他已启用的设备。系统保留必要的鱼缸标识、版本和删除标记，防止旧数据恢复。同时编辑可能保留多个版本，请逐一核对。</p>
 <h2>独立备份与分享</h2><p>删除记录不会自动清除导出的备份、本机恢复副本或已分享的图片。恢复副本可在「我的 → 备份与恢复」管理，导出文件和分享内容需在对应位置清理。系统设备备份可能包含应用资料，可在系统设置中管理。</p>
 <h2>桌面小组件</h2><p>小组件从本机共享容器读取当前鱼缸名称、状态、读数、换水进度、珊瑚株数及低库存数量等摘要，不读取完整日志或照片，不自行联网。主屏幕上的内容可能被他人看到，可移除小组件。</p>
 <h2>照片与通知</h2><p>仅接收你主动选择的照片。保存分享图时才请求写入相册。设置提醒时可申请本地通知权限，可在系统设置中关闭。</p>
 <h2>反馈与个人信息请求</h2><p>邮件反馈由你确认发送。开发者收到的邮箱、反馈内容及你主动附上的材料只用于处理相关问题，保留至处理及必要跟进完成后删除或去标识化，法律另有要求的除外。邮件服务自身的备份遵循相应服务规则。请勿发送密码或敏感资料。</p>
 <h2>联系我们</h2><p>如需查阅、更正、删除已提交的反馈，撤回相关授权或咨询数据处理问题，请联系海缸助手开发者 hi@wangjiacheng.com。私人 iCloud 中的养缸资料需通过你的设备管理。</p>
-<footer><a href="./">隐私政策</a> · <a href="./terms.html">用户协议</a> · <a href="./support.html">用户支持</a></footer></main></body></html>
+<footer><a href="./index.html?lang=zh-Hans#zh-Hans">隐私政策</a> · <a href="./terms.html?lang=zh-Hans#zh-Hans">用户协议</a> · <a href="./support.html">用户支持</a></footer></article>
+<article id="zh-Hant" lang="zh-Hant"><header><img src="./reef-mark.svg" alt=""><strong>海缸助手</strong></header>
+<nav><a lang="zh-Hans" hreflang="zh-Hans" href="?lang=zh-Hans#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh-Hant#zh-Hant" aria-current="page">繁體中文</a><a lang="en" hreflang="en" href="?lang=en#en">English</a><a lang="ja" hreflang="ja" href="?lang=ja#ja">日本語</a></nav>
+<h1>海缸助手隱私政策</h1><p>更新日期為 2026 年 12 月 28 日，適用於海缸助手 3.1。開發者聯絡方式為 hi@wangjiacheng.com。</p>
+<h2>本機記錄與分析</h2><p>無需註冊海缸助手帳號。魚缸資料、照片、測量、維護、滴定、魚類、珊瑚、耗材和設定儲存在裝置上。水質分析、用量估算和年度報告使用本機資料生成。App 不透過開發者伺服器收集養缸記錄，不使用廣告、行為追蹤或定位。</p>
+<h2>自願開啟 iCloud</h2><p>在「我的 → iCloud 同步」確認後，App 使用 Apple CloudKit 將全部魚缸的資料、照片、測量、維護、滴定、生物、耗材和目標範圍同步至目前 Apple 帳戶的私人資料庫，供同一帳戶的裝置使用。預設關閉，關閉時仍可離線記錄。提醒設定、外觀和本機還原副本不參與這項同步。</p>
+<h2>同步識別碼與背景更新</h2><p>本機儲存 CloudKit 傳回的帳戶識別碼和魚缸版本，用於防止不同帳戶混用、識別修改及處理衝突。開啟同步後，App 透過 Apple 的靜默通知獲知雲端變化，系統可在背景喚醒 App進行同步。關閉同步後，本裝置停止後續同步，不處理後續同步通知。</p>
+<h2>保留、關閉與刪除</h2><p>可隨時在「我的 → iCloud 同步」關閉本機同步。關閉或移除 App 不會清空雲端，重新開啟會處理停用期間的修改和刪除。本機資料保留至主動刪除或移除 App。雲端資料保留至同步刪除或由使用者在系統中清理，期限也受 Apple 服務規則影響。清理前請先在各裝置關閉同步。發現已同步魚缸的雲端記錄缺失時，App 會暫停上傳，確認後才會重新上傳。切換到獨立帳號資料後，原資料仍保留在本機，切回原帳號可重新使用。</p>
+<h2>如何刪除同步資料</h2><p>先確認相關裝置已完成同步，再刪除單條記錄或到「我的 → 魚缸管理」刪除魚缸。保持聯網，核對同步時間和其他裝置。刪除會同步到其他已啟用的裝置。系統保留必要的魚缸識別碼、版本和刪除標記，防止舊資料恢復。同時編輯可能保留多個版本，請逐一核對。</p>
+<h2>獨立備份與分享</h2><p>刪除記錄不會自動清除匯出的備份、本機還原副本或已分享的圖片。還原副本可在「我的 → 備份與還原」管理，匯出檔案和分享內容需在對應位置清理。系統裝置備份可能包含App 資料，可在系統設定中管理。</p>
+<h2>主畫面小工具</h2><p>小工具從本機共享容器讀取目前魚缸名稱、狀態、讀數、換水進度、珊瑚株數及低庫存數量等摘要，不讀取完整日誌或照片，不自行聯網。主畫面上的內容可能被他人看到，可移除小工具。</p>
+<h2>照片與通知</h2><p>僅接收你主動選擇的照片。儲存分享圖時才請求寫入相簿。設定提醒時可申請本地通知許可權，可在系統設定中關閉。</p>
+<h2>回饋與個人資訊請求</h2><p>郵件回饋由你確認傳送。開發者收到的電子郵件地址、回饋內容及你主動附上的材料只用於處理相關問題，保留至處理及必要跟進完成後刪除或去識別碼化，法律另有要求的除外。郵件服務自身的備份遵循相應服務規則。請勿傳送密碼或敏感資料。</p>
+<h2>聯絡我們</h2><p>如需查閱、更正、刪除已提交的回饋，撤回相關授權或諮詢資料處理問題，請聯絡海缸助手開發者 hi@wangjiacheng.com。私人 iCloud 中的養缸資料需透過你的裝置管理。</p>
+<footer><a href="./index.html?lang=zh-Hant#zh-Hant">隱私政策</a> · <a href="./terms.html?lang=zh-Hant#zh-Hant">使用者協議</a> · <a href="./support.html">使用者支援（簡體中文）</a></footer></article>
+<article id="en" lang="en"><header><img src="./reef-mark.svg" alt=""><strong>Reef Assistant</strong></header>
+<nav><a lang="zh-Hans" hreflang="zh-Hans" href="?lang=zh-Hans#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh-Hant#zh-Hant">繁體中文</a><a lang="en" hreflang="en" href="?lang=en#en" aria-current="page">English</a><a lang="ja" hreflang="ja" href="?lang=ja#ja">日本語</a></nav>
+<h1>Reef Assistant Privacy Policy</h1><p>Updated December 28, 2026. This policy applies to Reef Assistant 3.1. Contact the developer at hi@wangjiacheng.com</p>
+<h2>Local logs &amp; analysis</h2><p>No Reef Assistant account is required. Tank profiles, photos, measurements, care logs, dosing, fish, corals, supplies and settings are stored on your device. Water analysis, dose estimates and annual reports use local data. The app does not collect reef records through the developer’s servers or use ads, behavioral tracking or location services.</p>
+<h2>Optional iCloud sync</h2><p>After you confirm in Profile → iCloud Sync, the app uses Apple’s CloudKit to sync all tanks’ profiles, photos, measurements, care logs, dosing, livestock, supplies and target ranges to the current Apple Account’s private database for devices using that account. Sync is off by default. You can still log offline with sync off. Reminder settings, appearance and local recovery copies are excluded.</p>
+<h2>Sync identifiers and background updates</h2><p>This device stores the account identifier and tank versions returned by CloudKit to keep accounts separate, detect changes and resolve conflicts. When sync is on, Apple’s silent notifications signal cloud changes and the system may wake the app in the background to sync. Turning sync off stops further sync on this device and the app ignores subsequent sync notifications.</p>
+<h2>Retention, turning off sync and deletion</h2><p>Turn off sync on this device anytime in Profile → iCloud Sync. Turning it off or deleting the app leaves cloud data intact. Re-enabling sync processes changes and deletions made while it was off. Local data stays until you delete it or remove the app. Cloud data stays until deletion syncs or you clear it in system settings, subject to Apple’s service policies. Turn off sync on all devices before clearing cloud data. If a previously synced tank’s cloud record is missing, uploads pause until you confirm reuploading. Switching to separate account data keeps the original data on this device. Switch back to the original account to use it again.</p>
+<h2>How to delete synced data</h2><p>Make sure all relevant devices have finished syncing. Delete an individual record or remove a tank in Profile → Manage tanks. Stay online and check the sync time and other devices. Deletions propagate to other devices with sync enabled. The system retains necessary tank IDs, versions and deletion markers to prevent old data from returning. Concurrent edits may leave multiple versions. Check each one.</p>
+<h2>Backup &amp; sharing</h2><p>Deleting records won’t automatically remove exported backups, local recovery copies or shared images. Manage recovery copies in Profile → Backup &amp; restore. Remove exported files and shared content where they were saved or shared. Device backups may include app data and can be managed in system settings.</p>
+<h2>Widgets</h2><p>The widget reads a summary from shared storage on this device, including the current tank’s name, status, readings, water change progress, coral count and number of low-stock items. It doesn’t read full logs or photos or connect to the internet on its own. Others may see your Home Screen. You can remove the widget.</p>
+<h2>Photos &amp; notifications</h2><p>Only selected photos are received. Saving a share image requests permission to add it to Photos. You can allow local notifications when setting reminders and turn them off in Settings.</p>
+<h2>Feedback and personal data requests</h2><p>You confirm before sending feedback by email. The developer uses your email address, feedback and any attachments you choose to send only to resolve the issue. They are retained until resolution and any necessary follow-up, then deleted or de-identified unless otherwise required by law. Email provider backups follow the provider’s policies. Do not send passwords or sensitive information.</p>
+<h2>Contact us</h2><p>To access, correct or delete submitted feedback, withdraw related consent or ask about data processing, email hi@wangjiacheng.com to reach the Reef Assistant developer. Manage reef data in your private iCloud storage from your own devices.</p>
+<footer><a href="./index.html?lang=en#en">Privacy Policy</a> · <a href="./terms.html?lang=en#en">Terms of Use</a> · <a href="./support.html">Support (Simplified Chinese)</a></footer></article>
+<article id="ja" lang="ja"><header><img src="./reef-mark.svg" alt=""><strong>海水水槽アシスタント</strong></header>
+<nav><a lang="zh-Hans" hreflang="zh-Hans" href="?lang=zh-Hans#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh-Hant#zh-Hant">繁體中文</a><a lang="en" hreflang="en" href="?lang=en#en">English</a><a lang="ja" hreflang="ja" href="?lang=ja#ja" aria-current="page">日本語</a></nav>
+<h1>海水水槽アシスタントのプライバシーポリシー</h1><p>2026年12月28日更新。バージョン3.1に適用。連絡先 hi@wangjiacheng.com</p>
+<h2>端末上の記録と分析</h2><p>海水水槽アシスタントのアカウント登録は不要です。水槽情報、写真、測定値、お手入れ、添加、魚、サンゴ、消耗品、設定は端末に保存します。水質分析、添加量の推定、年間レポートには端末内のデータを使います。開発者のサーバー経由で水槽の記録を収集せず、広告、行動追跡、位置情報も使用しません。</p>
+<h2>iCloud同期は任意です</h2><p>「マイページ → iCloud同期」で確認すると、AppleのCloudKitを通じて全水槽の情報、写真、測定値、お手入れ、添加、生体、消耗品、目標範囲を現在のApple Accountのプライベートデータベースに同期し、同じアカウントの端末で利用できます。初期設定はオフで、オフでもオフラインで記録できます。通知設定、外観、端末内の復元用コピーは同期対象外です。</p>
+<h2>同期用識別子とバックグラウンド更新</h2><p>アカウントの混在を防ぎ、変更の検出と競合の処理を行うため、CloudKitが返すアカウント識別子と水槽のバージョンを端末に保存します。同期がオンのときはAppleのサイレント通知でクラウドの変更を検知し、システムがバックグラウンドでアプリを起動して同期する場合があります。オフにするとこの端末の同期は停止し、その後の同期通知は処理しません。</p>
+<h2>保持・停止・削除</h2><p>「マイページ → iCloud同期」でいつでもこの端末の同期をオフにできます。オフにしてもアプリを削除してもクラウドのデータは残ります。再度オンにすると停止中の変更や削除が反映されます。端末内のデータはご自身で削除するかアプリを削除するまで残ります。クラウドのデータは削除が同期されるかシステム設定で消去するまで残り、保存期間はAppleの規定にも左右されます。消去前に全端末で同期をオフにしてください。同期済みの水槽の記録がクラウドに見つからない場合はアップロードを一時停止し、確認後に再アップロードします。別アカウント用のデータに切り替えても元のデータは端末に残り、元のアカウントに戻すと再び使えます。</p>
+<h2>同期データの削除方法</h2><p>関係する端末の同期が完了したことを確認し、記録を個別に削除するか「マイページ → 水槽管理」で水槽を削除します。接続を維持し、同期時刻とほかの端末を確認してください。同期が有効なほかの端末にも削除が反映されます。古いデータが戻らないよう、必要な水槽ID、バージョン、削除の印を保持します。同時編集で複数の版が残る場合はそれぞれ確認してください。</p>
+<h2>バックアップと共有</h2><p>記録を削除しても、書き出したバックアップ、端末内の復元用コピー、共有した画像は自動削除されません。復元用コピーは「マイページ → バックアップと復元」で管理し、書き出したファイルや共有内容は保存先や共有先で削除してください。端末のバックアップにはアプリのデータが含まれる場合があり、システム設定で管理できます。</p>
+<h2>ウィジェット</h2><p>ウィジェットは端末内の共有領域から現在の水槽名、状態、測定値、換水の進捗、サンゴの株数、在庫の少ない品目数などの概要を読み取ります。ログ全文や写真は読み取らず、独自に通信しません。ホーム画面はほかの人に見られる場合があります。ウィジェットは取り外せます。</p>
+<h2>写真と通知</h2><p>選択した写真だけを受け取ります。共有画像の保存時のみ写真への追加許可を求めます。通知設定時に端末通知を許可でき、設定でオフにできます。</p>
+<h2>ご意見と個人情報に関するお問い合わせ</h2><p>ご意見のメールはご自身の確認後に送信されます。開発者はメールアドレス、ご意見、任意の添付資料を問題への対応にのみ使用します。対応と必要なフォローが終わるまで保管し、法律に別段の定めがない限り、その後削除するか個人を識別できないようにします。メールサービスのバックアップは各社の規定に従います。パスワードや機密情報は送らないでください。</p>
+<h2>お問い合わせ</h2><p>送信したご意見の開示・訂正・削除、関連する同意の撤回、データの取り扱いに関するお問い合わせは、海水水槽アシスタントの開発者 hi@wangjiacheng.com までご連絡ください。個人のiCloud内の水槽データはご自身の端末で管理してください。</p>
+<footer><a href="./index.html?lang=ja#ja">プライバシーポリシー</a> · <a href="./terms.html?lang=ja#ja">利用規約</a> · <a href="./support.html">サポート（簡体字中国語）</a></footer></article>
+</main>
+<script>
+const pages = Array.from(document.querySelectorAll('article'));
+function matchLanguage(tag) {
+  const code = tag.toLowerCase().replaceAll('_','-');
+  if (/^zh(-|$)/.test(code)) return /^zh-(hant|tw|hk|mo)(-|$)/.test(code) ? 'zh-Hant' : 'zh-Hans';
+  if (/^ja(-|$)/.test(code)) return 'ja';
+  if (/^en(-|$)/.test(code)) return 'en';
+}
+const requested = new URLSearchParams(location.search).get('lang');
+const lang = matchLanguage(requested || location.hash.slice(1)) ||
+  (navigator.languages || [navigator.language]).map(matchLanguage).find(Boolean) || 'zh-Hans';
+for (const article of pages) article.hidden = article.id !== lang;
+document.documentElement.lang = lang;
+document.title = document.getElementById(lang).querySelector('h1').textContent;
+</script></body></html>
